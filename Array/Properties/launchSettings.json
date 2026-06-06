@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Array": {
+      "commandName": "Project",
+      "commandLineArgs": "abc"
+    }
+  }
+}
